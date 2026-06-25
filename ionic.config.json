@@ -1,0 +1,7 @@
+{
+  "name": "gps-background-ionic",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
