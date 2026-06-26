@@ -5,11 +5,12 @@ Aplicacion Ionic/Angular con Capacitor para registrar ubicaciones en primer plan
 ## Ejecutar
 
 ```bash
-npm install
-npm run build
-npx cap sync android
-cd android
-.\gradlew.bat assembleDebug
+flutter clean
+flutter pub get
+flutter run (preferencia: conectar el celular por medio de USB para que se pruebe mediante el telefono habilitando las opciones de depuracion por USB e Instalar aplicaciones por USB)
+o tambien:
+flutter build apk --debug
+flutter build apk --release
 ```
 
 APK generado:
@@ -28,9 +29,4 @@ android/app/build/outputs/apk/debug/app-debug.apk
 6. Abre la app otra vez.
 7. La seccion `Ubicaciones` debe mostrar registros con estado `segundo plano`; el contador `Segundo plano` debe ser mayor que 0.
 
-Si no aparecen registros en segundo plano, revisa en ajustes del sistema:
-
-- Ubicacion de la app: `Permitir todo el tiempo`.
-- Bateria: sin restriccion para esta app.
-- Notificaciones: permitidas.
-- GPS/ubicacion del dispositivo: activo.
+## Capturas del funcionamiento
