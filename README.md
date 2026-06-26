@@ -29,4 +29,29 @@ android/app/build/outputs/apk/debug/app-debug.apk
 6. Abre la app otra vez.
 7. La seccion `Ubicaciones` debe mostrar registros con estado `segundo plano`; el contador `Segundo plano` debe ser mayor que 0.
 
+--------------------------
+
 ## Capturas del funcionamiento
+
+--------------------------
+
+## Pantalla de inicio
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/65a0e357-4ffd-4c8e-b64b-59f0c5ad6a8e" />
+
+### Nota: Como se realizo pruebas anteriores dentro de la aplicación, se implementó un botón de limpieza de las actividades y conteo
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/69c67048-fb87-4163-8c10-69a86fdfb620" />
+
+## Permisos
+<p align="center">
+  <img width="30%" alt="image" src="https://github.com/user-attachments/assets/2cab4448-d59a-49ad-bd77-2e26f531fe7a" />
+  <img width="30%" alt="image" src="https://github.com/user-attachments/assets/0e8a2f91-eb3a-4509-826c-90ffdf459380" />
+</p>
+
+## Notificación del uso del GPS en tiempo real
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/139d7feb-2d62-4a65-978e-ff22a56a2550" />
+
+## Historial de seguimiento
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/669e0f53-4c80-4cf4-ba2b-c9865062d24c" />
+
+## Eventos o sucesos realizados dentro de la app
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/c4f8db48-be93-43c6-a93a-64f78f7afea9" />
