@@ -2,15 +2,25 @@
 
 Aplicacion Ionic/Angular con Capacitor para registrar ubicaciones en primer plano y segundo plano en Android.
 
+Nota: las cuatro aplicaciones constan con su respectivo icono
+<img width="720" height="288" alt="image" src="https://github.com/user-attachments/assets/2a9a9f89-53b3-4292-9aaf-61de583fbc43" />
+
 ## Ejecutar
 
 ```bash
-flutter clean
-flutter pub get
-flutter run (preferencia: conectar el celular por medio de USB para que se pruebe mediante el telefono habilitando las opciones de depuracion por USB e Instalar aplicaciones por USB)
-o tambien:
-flutter build apk --debug
-flutter build apk --release
+npm install
+
+ionic serve
+
+# Ejecutar en Android
+ionic cap add android
+ionic cap sync android
+ionic cap run android
+
+# Generar APK Debug
+cd android
+En build/ Generate App bundles o APK 
+Generar APKS
 ```
 
 APK generado:
