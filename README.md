@@ -5,6 +5,15 @@ Aplicacion Ionic/Angular con Capacitor para registrar ubicaciones en primer plan
 Nota: las cuatro aplicaciones constan con su respectivo icono
 <img width="720" height="288" alt="image" src="https://github.com/user-attachments/assets/2a9a9f89-53b3-4292-9aaf-61de583fbc43" />
 
+## Video demostrativo
+
+El video cuenta con una duración de 3 minutos y se encuentra subido en la red social de Tiktok:
+
+**Video:**
+https://vt.tiktok.com/ZSCDfdtyR/
+
+---
+
 ## Ejecutar
 
 ```bash
